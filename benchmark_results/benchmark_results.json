@@ -1,0 +1,98 @@
+[
+    {
+        "query": "How does the system handle peak load?",
+        "strategy_a": [
+            {
+                "document": "Load balancers distribute incoming traffic across multiple backend services. This prevents individual servers from becoming overloaded and improves system stability.",
+                "score": 0.46687084436416626
+            },
+            {
+                "document": "Modern distributed systems handle sudden traffic spikes using horizontal autoscaling. When CPU or memory usage crosses configured thresholds, orchestration platforms like Kubernetes automatically provision additional containers.",
+                "score": 0.38101083040237427
+            },
+            {
+                "document": "Applications process asynchronous workloads using distributed message queues such as Kafka or RabbitMQ. This architecture decouples producers from consumers and prevents downstream bottlenecks during burst traffic.",
+                "score": 0.35521095991134644
+            }
+        ],
+        "expanded_query": "How does the platform manage traffic spikes, autoscaling, high concurrency, sudden workload surges, and increased request volume?",
+        "strategy_b": [
+            {
+                "document": "Modern distributed systems handle sudden traffic spikes using horizontal autoscaling. When CPU or memory usage crosses configured thresholds, orchestration platforms like Kubernetes automatically provision additional containers.",
+                "score": 0.6928608417510986
+            },
+            {
+                "document": "Applications process asynchronous workloads using distributed message queues such as Kafka or RabbitMQ. This architecture decouples producers from consumers and prevents downstream bottlenecks during burst traffic.",
+                "score": 0.5726966857910156
+            },
+            {
+                "document": "Load balancers distribute incoming traffic across multiple backend services. This prevents individual servers from becoming overloaded and improves system stability.",
+                "score": 0.45972132682800293
+            }
+        ]
+    },
+    {
+        "query": "What ensures reliability during failures?",
+        "strategy_a": [
+            {
+                "document": "Circuit breakers prevent cascading failures in microservice architectures. When repeated failures are detected, requests are temporarily blocked to protect dependent services.",
+                "score": 0.4613686800003052
+            },
+            {
+                "document": "To improve resiliency, systems commonly replicate databases across multiple availability zones. If the primary database becomes unavailable, failover mechanisms redirect traffic to secondary replicas.",
+                "score": 0.42567935585975647
+            },
+            {
+                "document": "Observability platforms collect logs, traces, and metrics from distributed services. Engineers use these telemetry signals to diagnose failures and monitor system health.",
+                "score": 0.35223811864852905
+            }
+        ],
+        "expanded_query": "How does the system provide resiliency, failover, fault tolerance, replication, and service recovery?",
+        "strategy_b": [
+            {
+                "document": "To improve resiliency, systems commonly replicate databases across multiple availability zones. If the primary database becomes unavailable, failover mechanisms redirect traffic to secondary replicas.",
+                "score": 0.715472936630249
+            },
+            {
+                "document": "Circuit breakers prevent cascading failures in microservice architectures. When repeated failures are detected, requests are temporarily blocked to protect dependent services.",
+                "score": 0.4788620173931122
+            },
+            {
+                "document": "Load balancers distribute incoming traffic across multiple backend services. This prevents individual servers from becoming overloaded and improves system stability.",
+                "score": 0.45719367265701294
+            }
+        ]
+    },
+    {
+        "query": "How are asynchronous workloads processed?",
+        "strategy_a": [
+            {
+                "document": "Applications process asynchronous workloads using distributed message queues such as Kafka or RabbitMQ. This architecture decouples producers from consumers and prevents downstream bottlenecks during burst traffic.",
+                "score": 0.5157328248023987
+            },
+            {
+                "document": "Data pipelines often use batch and stream processing together. Stream processing handles real-time events, while batch processing aggregates historical analytics workloads.",
+                "score": 0.45229706168174744
+            },
+            {
+                "document": "Caching layers like Redis reduce repeated database queries and improve response times for frequently accessed content. This significantly lowers latency for end users.",
+                "score": 0.34268563985824585
+            }
+        ],
+        "expanded_query": "How does the platform process background jobs, distributed queues, stream processing, and event-driven workloads?",
+        "strategy_b": [
+            {
+                "document": "Applications process asynchronous workloads using distributed message queues such as Kafka or RabbitMQ. This architecture decouples producers from consumers and prevents downstream bottlenecks during burst traffic.",
+                "score": 0.6076461672782898
+            },
+            {
+                "document": "Data pipelines often use batch and stream processing together. Stream processing handles real-time events, while batch processing aggregates historical analytics workloads.",
+                "score": 0.5777060389518738
+            },
+            {
+                "document": "Modern distributed systems handle sudden traffic spikes using horizontal autoscaling. When CPU or memory usage crosses configured thresholds, orchestration platforms like Kubernetes automatically provision additional containers.",
+                "score": 0.41746991872787476
+            }
+        ]
+    }
+]

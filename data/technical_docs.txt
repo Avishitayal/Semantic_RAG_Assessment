@@ -1,0 +1,29 @@
+Modern distributed systems handle sudden traffic spikes using horizontal autoscaling. 
+When CPU or memory usage crosses configured thresholds, orchestration platforms like Kubernetes automatically provision additional containers.
+
+To improve resiliency, systems commonly replicate databases across multiple availability zones. 
+If the primary database becomes unavailable, failover mechanisms redirect traffic to secondary replicas.
+
+Applications process asynchronous workloads using distributed message queues such as Kafka or RabbitMQ. 
+This architecture decouples producers from consumers and prevents downstream bottlenecks during burst traffic.
+
+Caching layers like Redis reduce repeated database queries and improve response times for frequently accessed content. 
+This significantly lowers latency for end users.
+
+Load balancers distribute incoming traffic across multiple backend services. 
+This prevents individual servers from becoming overloaded and improves system stability.
+
+Observability platforms collect logs, traces, and metrics from distributed services. 
+Engineers use these telemetry signals to diagnose failures and monitor system health.
+
+Circuit breakers prevent cascading failures in microservice architectures. 
+When repeated failures are detected, requests are temporarily blocked to protect dependent services.
+
+Data pipelines often use batch and stream processing together. 
+Stream processing handles real-time events, while batch processing aggregates historical analytics workloads.
+
+Container orchestration platforms automate deployment, scaling, and infrastructure management. 
+These systems improve operational efficiency and simplify workload scheduling.
+
+Content delivery networks cache static assets closer to end users. 
+This reduces latency and improves application performance globally.
